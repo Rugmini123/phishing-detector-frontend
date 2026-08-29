@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Phishing Website Detector</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>🛡️ Phishing Website Detector</h1>
+      <p class="subtitle">AI-powered URL analysis to detect phishing websites</p>
+    </header>
+
+    <div class="input-section">
+      <input type="text" id="urlInput" placeholder="Enter a website URL (e.g. https://example.com)" />
+      <button id="checkBtn">Analyze URL</button>
+    </div>
+
+    <div id="loading" class="hidden">
+      <div class="spinner"></div>
+      <p>Analyzing website... this may take a few seconds</p>
+    </div>
+
+    <div id="result" class="result-card hidden">
+      <div id="resultIcon" class="result-icon"></div>
+      <h2 id="resultLabel"></h2>
+      <p id="resultConfidence"></p>
+      <p id="resultUrl" class="result-url"></p>
+    </div>
+
+    <div id="errorBox" class="error-box hidden">
+      <p id="errorMessage"></p>
+    </div>
+
+    <footer>
+      <p>Academic AI/ML Project — Powered by Random Forest Classifier</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
